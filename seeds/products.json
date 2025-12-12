@@ -1,0 +1,1996 @@
+[
+  {
+    "name": "Agital Suite #1",
+    "version": "v2025.2.2",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-1/640/400",
+        "alt": "Product 1 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #1 for modern teams.",
+    "longDescription": "Agital Suite #1 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 135.85,
+      "uvp": 178.75,
+      "discount": 24
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #2",
+    "version": "v2024.3.3",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-2/640/400",
+        "alt": "Product 2 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #2 for modern teams.",
+    "longDescription": "Agital Suite #2 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 206.35,
+      "uvp": 286.6,
+      "discount": 28
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #3",
+    "version": "v2025.4.4",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-3/640/400",
+        "alt": "Product 3 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #3 for modern teams.",
+    "longDescription": "Agital Suite #3 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 126.24,
+      "uvp": 135.74,
+      "discount": 7
+    },
+    "inStock": false,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #4",
+    "version": "v2024.5.5",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-4/640/400",
+        "alt": "Product 4 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #4 for modern teams.",
+    "longDescription": "Agital Suite #4 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 321.76,
+      "uvp": 423.37,
+      "discount": 24
+    },
+    "inStock": false,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #5",
+    "version": "v2025.6.6",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-5/640/400",
+        "alt": "Product 5 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #5 for modern teams.",
+    "longDescription": "Agital Suite #5 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 200.53,
+      "uvp": 241.6,
+      "discount": 17
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #6",
+    "version": "v2024.7.7",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-6/640/400",
+        "alt": "Product 6 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #6 for modern teams.",
+    "longDescription": "Agital Suite #6 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 155.59,
+      "uvp": 183.05,
+      "discount": 15
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #7",
+    "version": "v2025.8.8",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-7/640/400",
+        "alt": "Product 7 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #7 for modern teams.",
+    "longDescription": "Agital Suite #7 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 323.61,
+      "uvp": 443.3,
+      "discount": 27
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #8",
+    "version": "v2024.9.9",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-8/640/400",
+        "alt": "Product 8 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #8 for modern teams.",
+    "longDescription": "Agital Suite #8 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 183.65,
+      "uvp": 218.63,
+      "discount": 16
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #9",
+    "version": "v2025.10.10",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-9/640/400",
+        "alt": "Product 9 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #9 for modern teams.",
+    "longDescription": "Agital Suite #9 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 101.55,
+      "uvp": 101.55
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #10",
+    "version": "v2024.11.11",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-10/640/400",
+        "alt": "Product 10 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #10 for modern teams.",
+    "longDescription": "Agital Suite #10 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 93.73,
+      "uvp": 115.71,
+      "discount": 19
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #11",
+    "version": "v2025.12.12",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-11/640/400",
+        "alt": "Product 11 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #11 for modern teams.",
+    "longDescription": "Agital Suite #11 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 277.4,
+      "uvp": 334.22,
+      "discount": 17
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #12",
+    "version": "v2024.1.13",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-12/640/400",
+        "alt": "Product 12 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #12 for modern teams.",
+    "longDescription": "Agital Suite #12 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 54.49,
+      "uvp": 55.6,
+      "discount": 2
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #13",
+    "version": "v2025.2.14",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-13/640/400",
+        "alt": "Product 13 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #13 for modern teams.",
+    "longDescription": "Agital Suite #13 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 61.45,
+      "uvp": 84.18,
+      "discount": 27
+    },
+    "inStock": false,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #14",
+    "version": "v2024.3.15",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-14/640/400",
+        "alt": "Product 14 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #14 for modern teams.",
+    "longDescription": "Agital Suite #14 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 140.49,
+      "uvp": 177.84,
+      "discount": 21
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #15",
+    "version": "v2025.4.16",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-15/640/400",
+        "alt": "Product 15 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #15 for modern teams.",
+    "longDescription": "Agital Suite #15 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 179.22,
+      "uvp": 232.75,
+      "discount": 23
+    },
+    "inStock": false,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #16",
+    "version": "v2024.5.17",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-16/640/400",
+        "alt": "Product 16 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #16 for modern teams.",
+    "longDescription": "Agital Suite #16 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 336.52,
+      "uvp": 460.98,
+      "discount": 27
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #17",
+    "version": "v2025.6.18",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-17/640/400",
+        "alt": "Product 17 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #17 for modern teams.",
+    "longDescription": "Agital Suite #17 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 434.05,
+      "uvp": 452.14,
+      "discount": 4
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #18",
+    "version": "v2024.7.19",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-18/640/400",
+        "alt": "Product 18 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #18 for modern teams.",
+    "longDescription": "Agital Suite #18 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 303.35,
+      "uvp": 340.84,
+      "discount": 11
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #19",
+    "version": "v2025.8.20",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-19/640/400",
+        "alt": "Product 19 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #19 for modern teams.",
+    "longDescription": "Agital Suite #19 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 59.84,
+      "uvp": 77.71,
+      "discount": 23
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #20",
+    "version": "v2024.9.1",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-20/640/400",
+        "alt": "Product 20 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #20 for modern teams.",
+    "longDescription": "Agital Suite #20 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 401.98,
+      "uvp": 462.05,
+      "discount": 13
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #21",
+    "version": "v2025.10.2",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-21/640/400",
+        "alt": "Product 21 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #21 for modern teams.",
+    "longDescription": "Agital Suite #21 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 416.87,
+      "uvp": 434.24,
+      "discount": 4
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #22",
+    "version": "v2024.11.3",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-22/640/400",
+        "alt": "Product 22 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #22 for modern teams.",
+    "longDescription": "Agital Suite #22 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 98.28,
+      "uvp": 134.63,
+      "discount": 27
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #23",
+    "version": "v2025.12.4",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-23/640/400",
+        "alt": "Product 23 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #23 for modern teams.",
+    "longDescription": "Agital Suite #23 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 432.4,
+      "uvp": 485.84,
+      "discount": 11
+    },
+    "inStock": false,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #24",
+    "version": "v2024.1.5",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-24/640/400",
+        "alt": "Product 24 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #24 for modern teams.",
+    "longDescription": "Agital Suite #24 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 84.32,
+      "uvp": 88.76,
+      "discount": 5
+    },
+    "inStock": false,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #25",
+    "version": "v2025.2.6",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-25/640/400",
+        "alt": "Product 25 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #25 for modern teams.",
+    "longDescription": "Agital Suite #25 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 152.33,
+      "uvp": 217.61,
+      "discount": 30
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #26",
+    "version": "v2024.3.7",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-26/640/400",
+        "alt": "Product 26 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #26 for modern teams.",
+    "longDescription": "Agital Suite #26 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 354.28,
+      "uvp": 421.76,
+      "discount": 16
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #27",
+    "version": "v2025.4.8",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-27/640/400",
+        "alt": "Product 27 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #27 for modern teams.",
+    "longDescription": "Agital Suite #27 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 43.55,
+      "uvp": 54.44,
+      "discount": 20
+    },
+    "inStock": false,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #28",
+    "version": "v2024.5.9",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-28/640/400",
+        "alt": "Product 28 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #28 for modern teams.",
+    "longDescription": "Agital Suite #28 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 142.49,
+      "uvp": 160.1,
+      "discount": 11
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #29",
+    "version": "v2025.6.10",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-29/640/400",
+        "alt": "Product 29 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #29 for modern teams.",
+    "longDescription": "Agital Suite #29 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 400.71,
+      "uvp": 413.1,
+      "discount": 3
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #30",
+    "version": "v2024.7.11",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-30/640/400",
+        "alt": "Product 30 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #30 for modern teams.",
+    "longDescription": "Agital Suite #30 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 444.76,
+      "uvp": 453.84,
+      "discount": 2
+    },
+    "inStock": false,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #31",
+    "version": "v2025.8.12",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-31/640/400",
+        "alt": "Product 31 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #31 for modern teams.",
+    "longDescription": "Agital Suite #31 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 61.13,
+      "uvp": 61.75,
+      "discount": 1
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #32",
+    "version": "v2024.9.13",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-32/640/400",
+        "alt": "Product 32 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #32 for modern teams.",
+    "longDescription": "Agital Suite #32 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 295.21,
+      "uvp": 335.47,
+      "discount": 12
+    },
+    "inStock": false,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #33",
+    "version": "v2025.10.14",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-33/640/400",
+        "alt": "Product 33 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #33 for modern teams.",
+    "longDescription": "Agital Suite #33 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 177.05,
+      "uvp": 229.93,
+      "discount": 23
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #34",
+    "version": "v2024.11.15",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-34/640/400",
+        "alt": "Product 34 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #34 for modern teams.",
+    "longDescription": "Agital Suite #34 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 327.72,
+      "uvp": 341.37,
+      "discount": 4
+    },
+    "inStock": false,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #35",
+    "version": "v2025.12.16",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-35/640/400",
+        "alt": "Product 35 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #35 for modern teams.",
+    "longDescription": "Agital Suite #35 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 72.18,
+      "uvp": 90.23,
+      "discount": 20
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #36",
+    "version": "v2024.1.17",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-36/640/400",
+        "alt": "Product 36 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #36 for modern teams.",
+    "longDescription": "Agital Suite #36 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 259.27,
+      "uvp": 355.16,
+      "discount": 27
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #37",
+    "version": "v2025.2.18",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-37/640/400",
+        "alt": "Product 37 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #37 for modern teams.",
+    "longDescription": "Agital Suite #37 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 214.7,
+      "uvp": 249.65,
+      "discount": 14
+    },
+    "inStock": false,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #38",
+    "version": "v2024.3.19",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-38/640/400",
+        "alt": "Product 38 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #38 for modern teams.",
+    "longDescription": "Agital Suite #38 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 317.68,
+      "uvp": 435.18,
+      "discount": 27
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #39",
+    "version": "v2025.4.20",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-39/640/400",
+        "alt": "Product 39 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #39 for modern teams.",
+    "longDescription": "Agital Suite #39 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 372.4,
+      "uvp": 418.43,
+      "discount": 11
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #40",
+    "version": "v2024.5.1",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-40/640/400",
+        "alt": "Product 40 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #40 for modern teams.",
+    "longDescription": "Agital Suite #40 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 86.25,
+      "uvp": 116.56,
+      "discount": 26
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #41",
+    "version": "v2025.6.2",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-41/640/400",
+        "alt": "Product 41 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #41 for modern teams.",
+    "longDescription": "Agital Suite #41 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 118.3,
+      "uvp": 166.62,
+      "discount": 29
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #42",
+    "version": "v2024.7.3",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-42/640/400",
+        "alt": "Product 42 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #42 for modern teams.",
+    "longDescription": "Agital Suite #42 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 285.21,
+      "uvp": 339.54,
+      "discount": 16
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #43",
+    "version": "v2025.8.4",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-43/640/400",
+        "alt": "Product 43 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #43 for modern teams.",
+    "longDescription": "Agital Suite #43 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 304.81,
+      "uvp": 401.06,
+      "discount": 24
+    },
+    "inStock": false,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #44",
+    "version": "v2024.9.5",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-44/640/400",
+        "alt": "Product 44 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #44 for modern teams.",
+    "longDescription": "Agital Suite #44 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 162.23,
+      "uvp": 176.34,
+      "discount": 8
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #45",
+    "version": "v2025.10.6",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-45/640/400",
+        "alt": "Product 45 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #45 for modern teams.",
+    "longDescription": "Agital Suite #45 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 99.02,
+      "uvp": 116.5,
+      "discount": 15
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #46",
+    "version": "v2024.11.7",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-46/640/400",
+        "alt": "Product 46 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #46 for modern teams.",
+    "longDescription": "Agital Suite #46 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 53.86,
+      "uvp": 63.36,
+      "discount": 15
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #47",
+    "version": "v2025.12.8",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-47/640/400",
+        "alt": "Product 47 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #47 for modern teams.",
+    "longDescription": "Agital Suite #47 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 184.52,
+      "uvp": 239.63,
+      "discount": 23
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #48",
+    "version": "v2024.1.9",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-48/640/400",
+        "alt": "Product 48 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #48 for modern teams.",
+    "longDescription": "Agital Suite #48 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 194.32,
+      "uvp": 228.61,
+      "discount": 15
+    },
+    "inStock": false,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #49",
+    "version": "v2025.2.10",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-49/640/400",
+        "alt": "Product 49 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #49 for modern teams.",
+    "longDescription": "Agital Suite #49 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 280.5,
+      "uvp": 400.71,
+      "discount": 30
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #50",
+    "version": "v2024.3.11",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-50/640/400",
+        "alt": "Product 50 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #50 for modern teams.",
+    "longDescription": "Agital Suite #50 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 185.98,
+      "uvp": 191.73,
+      "discount": 3
+    },
+    "inStock": false,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #51",
+    "version": "v2025.4.12",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-51/640/400",
+        "alt": "Product 51 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #51 for modern teams.",
+    "longDescription": "Agital Suite #51 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 291.27,
+      "uvp": 334.79,
+      "discount": 13
+    },
+    "inStock": false,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #52",
+    "version": "v2024.5.13",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-52/640/400",
+        "alt": "Product 52 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #52 for modern teams.",
+    "longDescription": "Agital Suite #52 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 53.99,
+      "uvp": 73.96,
+      "discount": 27
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #53",
+    "version": "v2025.6.14",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-53/640/400",
+        "alt": "Product 53 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #53 for modern teams.",
+    "longDescription": "Agital Suite #53 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 117.57,
+      "uvp": 125.07,
+      "discount": 6
+    },
+    "inStock": false,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #54",
+    "version": "v2024.7.15",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-54/640/400",
+        "alt": "Product 54 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #54 for modern teams.",
+    "longDescription": "Agital Suite #54 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 308.22,
+      "uvp": 428.08,
+      "discount": 28
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #55",
+    "version": "v2025.8.16",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-55/640/400",
+        "alt": "Product 55 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #55 for modern teams.",
+    "longDescription": "Agital Suite #55 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 346.69,
+      "uvp": 438.85,
+      "discount": 21
+    },
+    "inStock": false,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #56",
+    "version": "v2024.9.17",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-56/640/400",
+        "alt": "Product 56 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #56 for modern teams.",
+    "longDescription": "Agital Suite #56 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 244.22,
+      "uvp": 325.63,
+      "discount": 25
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #57",
+    "version": "v2025.10.18",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-57/640/400",
+        "alt": "Product 57 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #57 for modern teams.",
+    "longDescription": "Agital Suite #57 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 115.37,
+      "uvp": 155.91,
+      "discount": 26
+    },
+    "inStock": false,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #58",
+    "version": "v2024.11.19",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-58/640/400",
+        "alt": "Product 58 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #58 for modern teams.",
+    "longDescription": "Agital Suite #58 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 149.61,
+      "uvp": 154.24,
+      "discount": 3
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #59",
+    "version": "v2025.12.20",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-59/640/400",
+        "alt": "Product 59 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #59 for modern teams.",
+    "longDescription": "Agital Suite #59 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 54.21,
+      "uvp": 67.76,
+      "discount": 20
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #60",
+    "version": "v2024.1.1",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-60/640/400",
+        "alt": "Product 60 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #60 for modern teams.",
+    "longDescription": "Agital Suite #60 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 368.66,
+      "uvp": 491.55,
+      "discount": 25
+    },
+    "inStock": false,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #61",
+    "version": "v2025.2.2",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-61/640/400",
+        "alt": "Product 61 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #61 for modern teams.",
+    "longDescription": "Agital Suite #61 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 246.46,
+      "uvp": 246.46
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #62",
+    "version": "v2024.3.3",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-62/640/400",
+        "alt": "Product 62 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #62 for modern teams.",
+    "longDescription": "Agital Suite #62 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 138.85,
+      "uvp": 144.64,
+      "discount": 4
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #63",
+    "version": "v2025.4.4",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-63/640/400",
+        "alt": "Product 63 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #63 for modern teams.",
+    "longDescription": "Agital Suite #63 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 112.39,
+      "uvp": 127.72,
+      "discount": 12
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #64",
+    "version": "v2024.5.5",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-64/640/400",
+        "alt": "Product 64 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #64 for modern teams.",
+    "longDescription": "Agital Suite #64 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 65.05,
+      "uvp": 69.2,
+      "discount": 6
+    },
+    "inStock": false,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #65",
+    "version": "v2025.6.6",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-65/640/400",
+        "alt": "Product 65 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #65 for modern teams.",
+    "longDescription": "Agital Suite #65 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 262.95,
+      "uvp": 324.63,
+      "discount": 19
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #66",
+    "version": "v2024.7.7",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-66/640/400",
+        "alt": "Product 66 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #66 for modern teams.",
+    "longDescription": "Agital Suite #66 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 229.86,
+      "uvp": 290.96,
+      "discount": 21
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #67",
+    "version": "v2025.8.8",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-67/640/400",
+        "alt": "Product 67 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #67 for modern teams.",
+    "longDescription": "Agital Suite #67 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 97.38,
+      "uvp": 97.38
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #68",
+    "version": "v2024.9.9",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-68/640/400",
+        "alt": "Product 68 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #68 for modern teams.",
+    "longDescription": "Agital Suite #68 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 241.85,
+      "uvp": 322.47,
+      "discount": 25
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #69",
+    "version": "v2025.10.10",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-69/640/400",
+        "alt": "Product 69 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #69 for modern teams.",
+    "longDescription": "Agital Suite #69 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 246.03,
+      "uvp": 276.44,
+      "discount": 11
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #70",
+    "version": "v2024.11.11",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-70/640/400",
+        "alt": "Product 70 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #70 for modern teams.",
+    "longDescription": "Agital Suite #70 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 225.13,
+      "uvp": 274.55,
+      "discount": 18
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #71",
+    "version": "v2025.12.12",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-71/640/400",
+        "alt": "Product 71 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #71 for modern teams.",
+    "longDescription": "Agital Suite #71 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 417.3,
+      "uvp": 496.79,
+      "discount": 16
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #72",
+    "version": "v2024.1.13",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-72/640/400",
+        "alt": "Product 72 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #72 for modern teams.",
+    "longDescription": "Agital Suite #72 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 182.42,
+      "uvp": 212.12,
+      "discount": 14
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #73",
+    "version": "v2025.2.14",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-73/640/400",
+        "alt": "Product 73 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #73 for modern teams.",
+    "longDescription": "Agital Suite #73 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 468.82,
+      "uvp": 468.82
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #74",
+    "version": "v2024.3.15",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-74/640/400",
+        "alt": "Product 74 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #74 for modern teams.",
+    "longDescription": "Agital Suite #74 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 155.57,
+      "uvp": 170.96,
+      "discount": 9
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #75",
+    "version": "v2025.4.16",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-75/640/400",
+        "alt": "Product 75 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #75 for modern teams.",
+    "longDescription": "Agital Suite #75 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 455.1,
+      "uvp": 455.1
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #76",
+    "version": "v2024.5.17",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-76/640/400",
+        "alt": "Product 76 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #76 for modern teams.",
+    "longDescription": "Agital Suite #76 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 384.15,
+      "uvp": 436.53,
+      "discount": 12
+    },
+    "inStock": false,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #77",
+    "version": "v2025.6.18",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-77/640/400",
+        "alt": "Product 77 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #77 for modern teams.",
+    "longDescription": "Agital Suite #77 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 123.53,
+      "uvp": 138.8,
+      "discount": 11
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #78",
+    "version": "v2024.7.19",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-78/640/400",
+        "alt": "Product 78 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #78 for modern teams.",
+    "longDescription": "Agital Suite #78 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 245.41,
+      "uvp": 250.42,
+      "discount": 2
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #79",
+    "version": "v2025.8.20",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-79/640/400",
+        "alt": "Product 79 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #79 for modern teams.",
+    "longDescription": "Agital Suite #79 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 191.9,
+      "uvp": 274.14,
+      "discount": 30
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #80",
+    "version": "v2024.9.1",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-80/640/400",
+        "alt": "Product 80 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #80 for modern teams.",
+    "longDescription": "Agital Suite #80 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 54.32,
+      "uvp": 61.03,
+      "discount": 11
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #81",
+    "version": "v2025.10.2",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-81/640/400",
+        "alt": "Product 81 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #81 for modern teams.",
+    "longDescription": "Agital Suite #81 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 320.32,
+      "uvp": 376.85,
+      "discount": 15
+    },
+    "inStock": false,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #82",
+    "version": "v2024.11.3",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-82/640/400",
+        "alt": "Product 82 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #82 for modern teams.",
+    "longDescription": "Agital Suite #82 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 182.12,
+      "uvp": 260.17,
+      "discount": 30
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #83",
+    "version": "v2025.12.4",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-83/640/400",
+        "alt": "Product 83 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #83 for modern teams.",
+    "longDescription": "Agital Suite #83 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 94.02,
+      "uvp": 103.32,
+      "discount": 9
+    },
+    "inStock": false,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #84",
+    "version": "v2024.1.5",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-84/640/400",
+        "alt": "Product 84 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #84 for modern teams.",
+    "longDescription": "Agital Suite #84 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 358.95,
+      "uvp": 498.54,
+      "discount": 28
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #85",
+    "version": "v2025.2.6",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-85/640/400",
+        "alt": "Product 85 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #85 for modern teams.",
+    "longDescription": "Agital Suite #85 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 236.07,
+      "uvp": 240.89,
+      "discount": 2
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #86",
+    "version": "v2024.3.7",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-86/640/400",
+        "alt": "Product 86 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #86 for modern teams.",
+    "longDescription": "Agital Suite #86 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 237.67,
+      "uvp": 237.67
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #87",
+    "version": "v2025.4.8",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-87/640/400",
+        "alt": "Product 87 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #87 for modern teams.",
+    "longDescription": "Agital Suite #87 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 70.46,
+      "uvp": 99.24,
+      "discount": 29
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #88",
+    "version": "v2024.5.9",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-88/640/400",
+        "alt": "Product 88 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #88 for modern teams.",
+    "longDescription": "Agital Suite #88 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 209.03,
+      "uvp": 286.34,
+      "discount": 27
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #89",
+    "version": "v2025.6.10",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-89/640/400",
+        "alt": "Product 89 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #89 for modern teams.",
+    "longDescription": "Agital Suite #89 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 408,
+      "uvp": 429.47,
+      "discount": 5
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #90",
+    "version": "v2024.7.11",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-90/640/400",
+        "alt": "Product 90 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #90 for modern teams.",
+    "longDescription": "Agital Suite #90 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 238.59,
+      "uvp": 313.93,
+      "discount": 24
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #91",
+    "version": "v2025.8.12",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-91/640/400",
+        "alt": "Product 91 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #91 for modern teams.",
+    "longDescription": "Agital Suite #91 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 425.62,
+      "uvp": 448.02,
+      "discount": 5
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #92",
+    "version": "v2024.9.13",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-92/640/400",
+        "alt": "Product 92 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #92 for modern teams.",
+    "longDescription": "Agital Suite #92 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 332.3,
+      "uvp": 437.24,
+      "discount": 24
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #93",
+    "version": "v2025.10.14",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-93/640/400",
+        "alt": "Product 93 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #93 for modern teams.",
+    "longDescription": "Agital Suite #93 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 333.69,
+      "uvp": 422.39,
+      "discount": 21
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #94",
+    "version": "v2024.11.15",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-94/640/400",
+        "alt": "Product 94 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #94 for modern teams.",
+    "longDescription": "Agital Suite #94 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 133.2,
+      "uvp": 162.44,
+      "discount": 18
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #95",
+    "version": "v2025.12.16",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-95/640/400",
+        "alt": "Product 95 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #95 for modern teams.",
+    "longDescription": "Agital Suite #95 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 273.15,
+      "uvp": 374.18,
+      "discount": 27
+    },
+    "inStock": false,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #96",
+    "version": "v2024.1.17",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-96/640/400",
+        "alt": "Product 96 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #96 for modern teams.",
+    "longDescription": "Agital Suite #96 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 418.1,
+      "uvp": 480.57,
+      "discount": 13
+    },
+    "inStock": false,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #97",
+    "version": "v2025.2.18",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-97/640/400",
+        "alt": "Product 97 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #97 for modern teams.",
+    "longDescription": "Agital Suite #97 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 384.64,
+      "uvp": 442.11,
+      "discount": 13
+    },
+    "inStock": false,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #98",
+    "version": "v2024.3.19",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-98/640/400",
+        "alt": "Product 98 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #98 for modern teams.",
+    "longDescription": "Agital Suite #98 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 186.99,
+      "uvp": 252.69,
+      "discount": 26
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #99",
+    "version": "v2025.4.20",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-99/640/400",
+        "alt": "Product 99 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #99 for modern teams.",
+    "longDescription": "Agital Suite #99 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 37.29,
+      "uvp": 51.79,
+      "discount": 28
+    },
+    "inStock": false,
+    "avgRating": 0,
+    "reviewCount": 0
+  },
+  {
+    "name": "Agital Suite #100",
+    "version": "v2024.5.1",
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/agital-100/640/400",
+        "alt": "Product 100 screenshot"
+      }
+    ],
+    "shortDescription": "Powerful software toolset #100 for modern teams.",
+    "longDescription": "Agital Suite #100 delivers performance, reliability, and ease of use for software delivery teams. Includes integrations, monitoring, and automation features to accelerate workflows.",
+    "price": {
+      "reseller": 236.77,
+      "uvp": 275.31,
+      "discount": 14
+    },
+    "inStock": true,
+    "avgRating": 0,
+    "reviewCount": 0
+  }
+]

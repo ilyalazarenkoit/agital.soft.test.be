@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Alice Johnson",
+    "birth": "1992-02-15",
+    "email": "alice.johnson.1@example.com",
+    "passwordHash": "e6887b10c3c16ba16f414f624e8a6c29e857545e2914f8b8eb2365038ec4773b"
+  },
+  {
+    "name": "Bob Smith",
+    "birth": "1980-07-23",
+    "email": "bob.smith.2@example.com",
+    "passwordHash": "adc51f858f3b138ff7305029a20cf5870c8349b2c916ee2c10a17514622a1a31"
+  },
+  {
+    "name": "Charlie Brown",
+    "birth": "1994-09-26",
+    "email": "charlie.brown.3@example.com",
+    "passwordHash": "a30b12d30524958ef3fa275de352393aab19046f101949dc1c786fb724289c15"
+  },
+  {
+    "name": "Diana Prince",
+    "birth": "1981-11-02",
+    "email": "diana.prince.4@example.com",
+    "passwordHash": "6eba9c4685b0b59cd762844f6d266e8248fd9558ed49d7a97180d50d24b1c769"
+  },
+  {
+    "name": "Eve Adams",
+    "birth": "1994-07-10",
+    "email": "eve.adams.5@example.com",
+    "passwordHash": "acf4d2d54ee8f5a842757fa95f8685275e6111f5a6a9be0b21c7c24905c710f1"
+  },
+  {
+    "name": "Frank Miller",
+    "birth": "2002-01-23",
+    "email": "frank.miller.6@example.com",
+    "passwordHash": "25a3a6651deb14fa10728186e57b6650695d251bad3c7e6c8155f1e47632f747"
+  },
+  {
+    "name": "Grace Hopper",
+    "birth": "1987-10-02",
+    "email": "grace.hopper.7@example.com",
+    "passwordHash": "0f924691ea00495d875fcc8dd84b38ad1acf549b78b6621b9bde998313f2c366"
+  },
+  {
+    "name": "Heidi Klum",
+    "birth": "2001-06-14",
+    "email": "heidi.klum.8@example.com",
+    "passwordHash": "9989ba323890f3bc49c0613d9cc9cd2fb9ac7ab4d8f080e95b892289408ca753"
+  },
+  {
+    "name": "Ivan Petrov",
+    "birth": "2000-04-04",
+    "email": "ivan.petrov.9@example.com",
+    "passwordHash": "d4ff0b0d780b8d5ed630219c8808024630797e933936c16f9411221a4196b710"
+  },
+  {
+    "name": "Judy Garland",
+    "birth": "1985-10-21",
+    "email": "judy.garland.10@example.com",
+    "passwordHash": "0c2ecc5c5b0b23d68efaf72d1c11bdc7507fa753d6e78c10a36695ac7227db73"
+  }
+]
