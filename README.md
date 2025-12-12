@@ -1,98 +1,133 @@
-<p align="center">
-  <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="120" alt="Nest Logo" /></a>
-</p>
+# Agital.soft Online Shop - Backend
 
-[circleci-image]: https://img.shields.io/circleci/build/github/nestjs/nest/master?token=abc123def456
-[circleci-url]: https://circleci.com/gh/nestjs/nest
+NestJS backend for an online software shop with product catalog, search, reviews, and user authentication.
 
-  <p align="center">A progressive <a href="http://nodejs.org" target="_blank">Node.js</a> framework for building efficient and scalable server-side applications.</p>
-    <p align="center">
-<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/v/@nestjs/core.svg" alt="NPM Version" /></a>
-<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/l/@nestjs/core.svg" alt="Package License" /></a>
-<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/dm/@nestjs/common.svg" alt="NPM Downloads" /></a>
-<a href="https://circleci.com/gh/nestjs/nest" target="_blank"><img src="https://img.shields.io/circleci/build/github/nestjs/nest/master" alt="CircleCI" /></a>
-<a href="https://discord.gg/G7Qnnhy" target="_blank"><img src="https://img.shields.io/badge/discord-online-brightgreen.svg" alt="Discord"/></a>
-<a href="https://opencollective.com/nest#backer" target="_blank"><img src="https://opencollective.com/nest/backers/badge.svg" alt="Backers on Open Collective" /></a>
-<a href="https://opencollective.com/nest#sponsor" target="_blank"><img src="https://opencollective.com/nest/sponsors/badge.svg" alt="Sponsors on Open Collective" /></a>
-  <a href="https://paypal.me/kamilmysliwiec" target="_blank"><img src="https://img.shields.io/badge/Donate-PayPal-ff3f59.svg" alt="Donate us"/></a>
-    <a href="https://opencollective.com/nest#sponsor"  target="_blank"><img src="https://img.shields.io/badge/Support%20us-Open%20Collective-41B883.svg" alt="Support us"></a>
-  <a href="https://twitter.com/nestframework" target="_blank"><img src="https://img.shields.io/twitter/follow/nestframework.svg?style=social&label=Follow" alt="Follow us on Twitter"></a>
-</p>
-  <!--[![Backers on Open Collective](https://opencollective.com/nest/backers/badge.svg)](https://opencollective.com/nest#backer)
-  [![Sponsors on Open Collective](https://opencollective.com/nest/sponsors/badge.svg)](https://opencollective.com/nest#sponsor)-->
+## Architecture
 
-## Description
+### Technology Stack
 
-[Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
+- **NestJS 11**: Modular framework following clean architecture principles. Chosen for its dependency injection, decorators, and built-in validation.
+- **MongoDB with Mongoose**: Document database with ODM for schema validation and type safety. Better fit than SQL for product catalog with flexible attributes.
+- **JWT Authentication**: Stateless authentication using JSON Web Tokens. Simple and scalable for test assignment.
 
-## Project setup
+### Project Structure
 
-```bash
-$ npm install
-```
+Feature-based module organization:
 
-## Compile and run the project
+- `products/`: Product management with catalog, search, and detail endpoints
+- `reviews/`: Review system with filtering and pagination
+- `auth/`: User registration and JWT-based authentication
 
-```bash
-# development
-$ npm run start
+Each module contains: schema, service (business logic), controller (HTTP layer), DTOs (validation).
 
-# watch mode
-$ npm run start:dev
+## API Endpoints
 
-# production mode
-$ npm run start:prod
-```
+### Products
 
-## Run tests
+**GET /products/home**
 
-```bash
-# unit tests
-$ npm run test
+- Returns two curated lists: newest and top-rated products
+- Query: `limit` (default: 10)
+- Response: `{ newest: [], topRated: [] }`
+- **Rationale**: Single request for homepage reduces client-side complexity
 
-# e2e tests
-$ npm run test:e2e
+**GET /products**
 
-# test coverage
-$ npm run test:cov
-```
+- Catalog with pagination and sorting
+- Query: `sort` (newest|top-rated), `page`, `limit` (default: 20)
+- Response: `{ items: [], page, limit, total, totalPages }`
+- **Rationale**: Separated from home endpoint for flexibility and scalability
 
-## Deployment
+**GET /products/search**
 
-When you're ready to deploy your NestJS application to production, there are some key steps you can take to ensure it runs as efficiently as possible. Check out the [deployment documentation](https://docs.nestjs.com/deployment) for more information.
+- Full-text search using MongoDB text index
+- Query: `q` (required), `page`, `limit`
+- Response: Same pagination structure, sorted by relevance score
+- **Rationale**: Database-level search with weighted fields (name: 10, shortDescription: 5, longDescription: 1) ensures fast, relevant results
 
-If you are looking for a cloud-based platform to deploy your NestJS application, check out [Mau](https://mau.nestjs.com), our official platform for deploying NestJS applications on AWS. Mau makes deployment straightforward and fast, requiring just a few simple steps:
+**GET /products/:id**
 
-```bash
-$ npm install -g @nestjs/mau
-$ mau deploy
-```
+- Single product details
+- **Rationale**: Separate from reviews endpoint to allow independent loading and caching
 
-With Mau, you can deploy your application in just a few clicks, allowing you to focus on building features rather than managing infrastructure.
+### Reviews
 
-## Resources
+**GET /products/:productId/reviews**
 
-Check out a few resources that may come in handy when working with NestJS:
+- Paginated reviews with optional star filter
+- Query: `stars` (1-5), `page`, `limit` (default: 10)
+- Response: `{ items: [], page, limit, total, totalPages }`
+- **Rationale**: Separated from product endpoint to handle large review volumes efficiently
 
-- Visit the [NestJS Documentation](https://docs.nestjs.com) to learn more about the framework.
-- For questions and support, please visit our [Discord channel](https://discord.gg/G7Qnnhy).
-- To dive deeper and get more hands-on experience, check out our official video [courses](https://courses.nestjs.com/).
-- Deploy your application to AWS with the help of [NestJS Mau](https://mau.nestjs.com) in just a few clicks.
-- Visualize your application graph and interact with the NestJS application in real-time using [NestJS Devtools](https://devtools.nestjs.com).
-- Need help with your project (part-time to full-time)? Check out our official [enterprise support](https://enterprise.nestjs.com).
-- To stay in the loop and get updates, follow us on [X](https://x.com/nestframework) and [LinkedIn](https://linkedin.com/company/nestjs).
-- Looking for a job, or have a job to offer? Check out our official [Jobs board](https://jobs.nestjs.com).
+**POST /products/:productId/reviews**
 
-## Support
+- Create review (no authentication required for test assignment)
+- Body: `{ name, stars (1-5), text }`
+- Automatically recalculates product `avgRating` and `reviewCount`
+- **Rationale**: Anonymous reviews reduce friction; rating recalculation ensures data consistency
 
-Nest is an MIT-licensed open source project. It can grow thanks to the sponsors and support by the amazing backers. If you'd like to join them, please [read more here](https://docs.nestjs.com/support).
+### Authentication
 
-## Stay in touch
+**POST /auth/register**
 
-- Author - [Kamil Myśliwiec](https://twitter.com/kammysliwiec)
-- Website - [https://nestjs.com](https://nestjs.com/)
-- Twitter - [@nestframework](https://twitter.com/nestframework)
+- User registration with email uniqueness check
+- Body: `{ name, birth, email, password }`
+- Returns JWT token and user data
+- **Rationale**: Simple registration flow with password hashing (bcrypt, 10 rounds)
 
-## License
+**POST /auth/login**
 
-Nest is [MIT licensed](https://github.com/nestjs/nest/blob/master/LICENSE).
+- User authentication
+- Body: `{ email, password }`
+- Returns JWT token (7-day expiration)
+- **Rationale**: Stateless JWT eliminates need for server-side session storage
+
+## Database Design
+
+### Schemas
+
+**Product Schema**
+
+- Embedded subdocuments for `price` and `images` arrays
+- Computed fields: `avgRating`, `reviewCount` (updated on review creation)
+- Timestamps: `createdAt`, `updatedAt`
+
+**Review Schema**
+
+- References: `productId` (ObjectId), optional `userId` (ObjectId)
+- Fields: `name`, `stars` (1-5), `text`, `createdAt`
+- **Rationale**: Optional `userId` allows anonymous reviews while supporting future user association
+
+**User Schema**
+
+- Fields: `name`, `birth` (YYYY-MM-DD), `email` (unique), `password` (hashed)
+
+### Indexes
+
+**Text Index** (Product)
+
+- Fields: `name`, `shortDescription`, `longDescription`
+- Weights: name (10), shortDescription (5), longDescription (1)
+- **Rationale**: Prioritizes product name matches in search results
+
+**Compound Index** (Product)
+
+- Fields: `{ inStock: 1, 'price.uvp': 1 }`
+- **Rationale**: Optimizes filtered catalog queries (in-stock products sorted by price)
+
+**Sorting Strategy**
+
+- All queries include `_id` as secondary sort key
+- **Rationale**: Ensures stable pagination when primary sort values are identical
+
+
+## Seed Data
+
+Seed scripts generate test data:
+
+- `seeds/generate-products.js`: 100 products with random attributes
+- `seeds/generate-reviews.js`: 2-5 reviews per product
+- `seeds/generate-users.js`: 10 test users
+- `seeds/import.js`: Imports all data and recalculates ratings
+
+Run: `npm run seed:import`
